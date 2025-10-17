@@ -1,0 +1,120 @@
+.exampleclass1{
+
+
+  background-image: url('https://hips.hearstapps.com/hmg-prod/images/cdb010120rdlambo-001-1576602536.jpg?crop=0.638xw:0.638xh;0.117xw,0.143xh&resize=640:*');
+  background-attachment: fixed;
+  background-size: cover;
+  background-repeat: no-repeat;
+  /* Other styling for your page can go here */
+
+ width: 100%; text-align: center;padding: 400px 0;
+box-shadow: 5px 5px 10px 2px rgba(0, 0, 0, 0.5); /* Offset X, Offset Y, Blur, Spread, Color */
+
+}
+
+.exampleclass2{background: blue; width: 50%; float: right; text-align: center;padding: 400px 0;
+
+background-image: url('https://cdn.britannica.com/82/195482-050-2373E635/Amalfi-Italy.jpg');
+  background-attachment: fixed;
+  background-size: cover;
+  background-repeat: no-repeat;
+  /* Other styling for your page can go here */
+
+
+ clip-path: polygon(0% 15%, 50% 11%, 15% 0%, 85% 0%, 50% 12%, 100% 15%, 100% 85%, 77% 53%, 85% 100%, 15% 100%, 63% 85%, 0% 85%);
+
+
+}
+
+.exampleclass3{background: red; width: 50%; float: left; text-align: center;padding: 400px 0;
+
+background-image: url('https://www.mymovingreviews.com/move/wp-content/uploads/2015/05/money-widthrawal.gif');
+  background-attachment: fixed;
+  background-size: cover;
+  background-repeat: no-repeat;
+
+ clip-path: polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%);
+
+}
+
+.exampleclass4{background: yellow; width: 50%; float: left; text-align: center;padding: 400px 0;
+
+    background-image: url('https://www.mymovingreviews.com/move/wp-content/uploads/2015/05/moving-quote.gif');
+  background-attachment: fixed;
+  background-size: cover;
+  background-repeat: no-repeat;
+  /* Other styling for your page can go here */
+
+ clip-path: polygon(35% 55%, 15% 15%, 15% 0%, 85% 0%, 85% 15%, 60% 53%, 100% 85%, 85% 85%, 85% 100%, 15% 100%, 15% 85%, 0% 85%);
+
+}
+
+.exampleclass5{background: purple; width: 40%; text-align: center;padding: 400px 0; float: left;
+
+  background-image: url('https://www.mymovingreviews.com/move/wp-content/uploads/2015/05/moving-quote.gif');
+  background-attachment: fixed;
+  background-size: cover;
+  background-repeat: no-repeat;
+  /* Other styling for your page can go here */
+
+  clip-path: polygon(50% 0%, 84% 7%, 98% 35%, 93% 68%, 79% 91%, 50% 70%, 21% 91%, 3% 67%, 2% 35%, 20% 8%);
+
+ 
+}
+
+.exampleclass6{background: yellow; width:40%; float: left; text-align: center;padding: 400px 0; align-items: center;
+
+    background-image: url('https://ridermagazine.com/wp-content/uploads/2018/07/Yamaha-Tracer-900-GT-01-lead.jpg'); 
+  background-attachment: fixed;
+  background-size: cover;
+  background-repeat: no-repeat;
+  /* Other styling for your page can go here */
+ box-shadow: 5px 5px 10px 2px rgba(0, 0, 0, 0.5); /* Offset X, Offset Y, Blur, Spread, Color */
+ clip-path: polygon(50% 0%, 90% 20%, 100% 60%, 75% 100%, 25% 100%, 0% 60%, 10% 20%);
+
+ 
+}
+
+.exampleclass7{background: red; width: 40%; float: left; text-align: center;padding: 400px 0;
+
+    background-image: url('https://cloudfront-us-east-1.images.arcpublishing.com/octane/6XQXLSDP3BH2TKTGXFEJDJYRIM.jpg');
+  background-position:center;
+  background-attachment: fixed;
+  background-size: cover;
+  background-repeat: no-repeat;
+  
+ box-shadow: 5px 5px 10px 2px rgba(0, 0, 0, 0.5); /* Offset X, Offset Y, Blur, Spread, Color */}
+
+
+  .exampleclass8{background: green; width: 40%; text-align: center;padding: 400px 0; float: left;
+  
+  background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQtCpjd6aYP4lBmTl3ry17zGTpgex2p3HlLg&s');
+  background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+    /* Other styling for your page can go here */
+
+    clip-path: polygon(25% 0%, 100% 0%, 75% 100%, 0% 100%);
+  }
+
+  .exampleclass9{background: blue; width:40%; float: left; text-align: center;padding: 400px 0;
+
+    background-image: url('https://pleated-jeans.com/wp-content/uploads/2025/04/funny-random-pictures-4-6-25-16.jpg');
+  background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+   box-shadow: 5px 5px 10px 2px rgba(0, 0, 0, 0.5); /* Offset X, Offset Y, Blur, Spread, Color */
+  }
+
+  .exampleclass10{background: pink; width:60%; float: left; text-align: center;padding: 400px 0;
+
+    background-image: url('https://i.redd.it/jeuusd992wd41.jpg');
+   background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+    /* Other styling for your page can go here */
+    box-shadow: 5px 5px 10px 2px rgba(0, 0, 0, 0.5); /* Offset X, Offset Y, Blur, Spread, Color */
+  }
